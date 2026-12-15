@@ -44,6 +44,3 @@ Add your GitHub Pages URL here.
 
 ---
 
-**Created by:** Krishnapriya A R
-
-**Task:** Biography Page – #cl-web-biographypage
